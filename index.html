@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Efficient Deep Learning Model for Small Object Detection in Aerial Imagery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <h1>Efficient Deep Learning Model for Small Object Detection in Aerial Imagery</h1>
+    <button id="themeToggle">🌙 Toggle Theme</button>
+  </header>
+
+  <main>
+    <!-- Upload Section -->
+    <section class="upload-section">
+      <h2>Upload Aerial Image</h2>
+
+      <div class="upload-area" id="uploadArea">
+        <input type="file" id="fileInput" accept="image/*" />
+        <label for="fileInput" class="upload-label">Click or Drag an Image Here</label>
+      </div>
+
+      <img id="previewImage" style="max-width: 350px; display:none; margin-top: 20px; border-radius: 10px;" />
+
+      <button id="detectBtn">Detect Objects</button>
+      <p id="statusMsg"></p>
+      <div id="loader" class="loader" style="display:none;"></div>
+    </section>
+
+    <!-- Image Display Section -->
+    <section class="image-section">
+      <div class="image-container">
+        <h3>Uploaded Image</h3>
+        <img id="uploadedImage" src="" alt="">
+      </div>
+
+      <div class="image-container">
+        <h3>Detection Output</h3>
+        <div class="zoom-container">
+          <canvas id="outputCanvas"></canvas>
+        </div>
+        <button id="downloadBtn">Download Output</button>
+      </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="results-section">
+      <h2>Detection Results</h2>
+      <p id="countText"></p>
+      <ul id="resultsList"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 | Efficient Deep Learning Model For Small Object Detection in Aerial Imagery</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
